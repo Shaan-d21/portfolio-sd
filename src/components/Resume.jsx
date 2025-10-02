@@ -4,14 +4,14 @@ import { Download, Eye } from 'lucide-react';
 const Resume = () => {
   const handleDownload = () => {
     const link = document.createElement("a");
-    link.href = "./public/Shaan_Dewang_Resume.pdf"; // path inside public folder
+    link.href = "/Shaan_Dewang_Resume.pdf"; // path inside public folder
     link.download = "Shaan_Dewang_Resume.pdf"; // file name for the download
     link.click();
     // alert('Resume download functionality would be implemented here');
   };
 
   const handleView = () => {
-    window.open("./public/Shaan_Dewang_Resume.pdf", "_blank");
+    window.open("/Shaan_Dewang_Resume.pdf", "_blank");
     // alert('Resume viewing functionality would be implemented here');
   };
 

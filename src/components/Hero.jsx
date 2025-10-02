@@ -1,5 +1,6 @@
 import React from 'react';
 import { ChevronDown, Download, Mail } from 'lucide-react';
+import profilePic from '../assets/SD-profile.png';
 
 const Hero = () => {
   const scrollToSection = (href) => {
@@ -16,7 +17,7 @@ const Hero = () => {
           {/* Profile Image Placeholder */}
           <div className="mb-8">
             <div className="w-48 h-48 mx-auto rounded-full bg-gradient-to-r from-blue-400 to-purple-500 shadow-2xl flex items-center justify-center text-white text-6xl font-bold">
-              <img src="./SD-profile.png" alt="" />
+              <img src={profilePic} alt="" />
             </div>
           </div>
 
