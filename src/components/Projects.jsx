@@ -15,7 +15,7 @@ const Projects = () => {
     },
     {
       title: 'Brew Haven - Cafe website',
-      image: 'https://github.com/Shaan-d21/Brew-Haven-Modern-React-Cafe-Website/raw/main/image.png',
+      image: 'https://github.com/Shaan-d21/Brew-Haven-Modern-React-Cafe-Website/raw/main/images/image.png',
       description: 'A modern, responsive café website built with React.js & Tailwind CSS. Features include menu browsing, order & cart system, mock checkout, authentication, account management, and reusable components. Warm café-style UI with smooth animations & mobile-first design.',
       techStack: ['ReactJs', 'TailwindCSS'],
       github: 'https://github.com/Shaan-d21/Brew-Haven-Modern-React-Cafe-Website',
