@@ -19,16 +19,16 @@ const Projects = () => {
       description: 'A modern, responsive café website built with React.js & Tailwind CSS. Features include menu browsing, order & cart system, mock checkout, authentication, account management, and reusable components. Warm café-style UI with smooth animations & mobile-first design.',
       techStack: ['ReactJs', 'TailwindCSS'],
       github: 'https://github.com/Shaan-d21/Brew-Haven-Modern-React-Cafe-Website',
-      demo: '#',
+      demo: 'https://brew-haven-sd.vercel.app/',
       type: 'Personal Project'
     },
     {
       title: 'Explore India',
       image: 'https://github.com/Shaan-d21/Explore-India/blob/main/images/image.png?raw=true',
-      description: 'A simple music player made with HTML, CSS, and JavaScript. This music player will have all the features found in a typical music player. You will be able to add, play, pause and seek songs that have been added.',
+      description: 'A React.js travel guide to explore India beyond the Taj Mahal. Features home, destinations, and detail pages with filters, search, galleries, and maps. Built with React Router, Tailwind CSS, and mock data. Fully responsive UI with categories like Nature, Adventure, Spiritual, and more for seamless discovery.',
       techStack: ['ReactJs', 'TailwindCSS'],
-      github: 'https://github.com/Shaan-d21/Music-Webapp',
-      demo: '#',
+      github: 'https://github.com/Shaan-d21/Explore-India',
+      demo: 'https://explore-india-sd.vercel.app/',
       type: 'Personal Project'
     },
     {

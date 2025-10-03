@@ -13,7 +13,7 @@ const Education = () => {
         'Relevant Coursework: Data Structures, Algorithms, Database Systems, Web Development',
         'TCS CodeVita Season 11 | Global Rank: 3009',
         'Scored first position in initial round of internal coding competation',
-        'Completed Google Cloud Study Jam: Cloud Computing Fundamentals and earned goodies on successful completion of modules.'
+        'Completed Google Cloud Study Jam: Cloud Computing Fundamentals and earned goodies on successful completion of modules'
       ]
     },
     {

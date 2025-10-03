@@ -104,7 +104,7 @@ const Resume = () => {
 
             <div className="mt-8 text-center">
               <p className="text-gray-500 text-sm">
-                Last updated: September 2025 | File size: ~150KB
+                Last updated: October 2025 | File size: ~195KB
               </p>
             </div>
           </div>
